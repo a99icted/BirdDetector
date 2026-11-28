@@ -1,0 +1,33 @@
+# Виртуальные окружения
+/venv/
+/.venv/
+/env/
+
+# Кэши и скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Веса моделей и результаты работы
+/models/
+/output/
+/runs/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+Desktop.ini
